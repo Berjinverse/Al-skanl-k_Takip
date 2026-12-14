@@ -2,12 +2,6 @@
 
 Günlük Adım, kullanıcının günlük alışkanlıklarını (kitap okumak, su içmek, yürüyüş yapmak gibi) ekleyip son 7 gün için işaretleyebildiği ve üst üste yapılan gün sayısını (seri) görebildiği sade bir web uygulamasıdır. Veriler tarayıcının **LocalStorage** alanında saklanır; sunucu veya hesap gerekmez.
 
-Bu proje, *Web Geliştirme; Yapay Zeka Proje Yönergesi* kapsamında hazırlanmıştır.
-
-![Uygulama ekran görüntüsü](docs/ekran-goruntusu.png)
-
-- **Canlı bağlantı:** `BURAYA_CANLI_LINKI_YAPIŞTIRIN`
-- **GitHub deposu:** `BURAYA_GITHUB_LINKINI_YAPIŞTIRIN`
 
 ## Özellikler
 
