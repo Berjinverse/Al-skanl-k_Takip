@@ -36,7 +36,7 @@ Bilgisayarında [Node.js](https://nodejs.org) (18 veya üzeri) kurulu olmalıdı
 
 ```bash
 # 1. Depoyu indir
-git clone BURAYA_GITHUB_LINKINI_YAPIŞTIRIN
+git clone https://github.com/Berjinverse/Al-skanl-k_Takip
 cd gunluk-adim
 
 # 2. Paketleri kur
